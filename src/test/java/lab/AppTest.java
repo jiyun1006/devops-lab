@@ -6,6 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class AppTest {
     @Test
     void returnsExpectedVersion() {
-        assertEquals("v1", new App().version());
+        assertEquals("v2", new App().version());
     }
 }
